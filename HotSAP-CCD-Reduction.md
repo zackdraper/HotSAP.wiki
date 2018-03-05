@@ -1,6 +1,6 @@
 ## Installation
 
-This module requires IRAF, as well as all of the listed python modules to be installed. (PyRAF, scipy, numpy, astropy, and astroquery). The code will also expect there to be a wavelength calibration file to convert echelle orders to units of wavelength. A tool called wavelength_calibration.ipynb is included to calibrate an emission lamp spectrum by hand.
+This module requires IRAF, as well as all of the listed python modules to be installed. (PyRAF, scipy, numpy, astropy, and astroquery). The code will also expect there to be a wavelength calibration file to convert echelle orders to units of wavelength. A tool called __wavelength_calibration.ipynb__ is included to calibrate an emission lamp spectrum by hand.
 
 ## Description
 
