@@ -8,10 +8,10 @@ This module extracts a 1D spectrum from echelle CCD data. It will auto-detect wh
 
 ## Procedure
 
-Step 1) After pulling from github, run python HotSAP_CCD_reduction.py (better if run in ipython for debugging)
+Step 1) After pulling from github, run _python HotSAP_CCD_reduction.py_ (better if run in ipython for debugging)
 
 Step 2) Answer yes to making calibrations and no to everything else.
 
-Step 3) Make a wavelength calibration file using the tool wavelength_calibration.ipynb An example is included in the calibrations directory.
+Step 3) Make a wavelength calibration file using the tool _wavelength_calibration.ipynb_ An example is included in the calibrations directory.
 
-Step 4) Re-run HotSAP_CCD_reduction.py and answer questions for running reduction on raw object files. "Beast" mode is for ignoring all input and running on all available data.
+Step 4) Re-run _HotSAP_CCD_reduction.py_ and answer questions for running reduction on raw object files. "Beast" mode is for ignoring all input and running on all available data.
